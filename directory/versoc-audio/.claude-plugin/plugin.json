@@ -1,0 +1,38 @@
+{
+  "name": "versoc-audio",
+  "displayName": "Versoc Audio Alignment",
+  "version": "1.0.0",
+  "description": "Align a recording with supplied lyrics using prepaid Versoc credit. Check the price before processing and save LRC, SRT, VTT or word-level JSON locally.",
+  "author": {
+    "name": "Versoc",
+    "url": "https://versoc.com"
+  },
+  "homepage": "https://versoc.com/developers/commercial-preview.html",
+  "repository": "https://github.com/BigStupidTech/versoc-timestamps/tree/audio-v1.0.0/directory/versoc-audio",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "lyrics",
+    "audio",
+    "word timestamps",
+    "forced alignment",
+    "LRC",
+    "captions"
+  ],
+  "network": { "hosts": ["lyric-timestamps-crnvkcp4ya-uc.a.run.app"] },
+  "userConfig": {
+    "prepaid_key": {
+      "type": "string",
+      "title": "Versoc prepaid API key",
+      "description": "A dedicated revocable key from Versoc billing, with a low spending limit. Never enter it in chat.",
+      "required": true,
+      "sensitive": true
+    },
+    "working_folder": {
+      "type": "string",
+      "title": "Private song folder",
+      "description": "Absolute path to a dedicated local folder containing only recordings and UTF-8 text files you can share with Versoc. Keep your recovery records here.",
+      "required": true
+    }
+  }
+}
