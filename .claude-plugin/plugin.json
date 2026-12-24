@@ -1,0 +1,9 @@
+{
+  "name": "versoc",
+  "version": "0.1.0",
+  "description": "Generate word timestamps, synced lyrics and subtitles from your audio and supplied text with a per-job USD cap.",
+  "author": { "name": "Versoc" },
+  "homepage": "https://versoc.com/developers/commercial-preview.html",
+  "repository": "https://github.com/BigStupidTech/versoc-timestamps",
+  "keywords": ["lyrics", "forced-alignment", "word-timestamps", "lrc", "srt", "vtt", "audio"]
+}

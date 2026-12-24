@@ -1,0 +1,12 @@
+{
+  "name": "versoc-tools",
+  "metadata": { "description": "Create word timings, lyrics and subtitles from recordings and supplied text with the Versoc API." },
+  "owner": { "name": "Versoc" },
+  "plugins": [
+    {
+      "name": "versoc",
+      "source": "./",
+      "description": "Align a local song with its lyrics using prepaid Versoc credit and an explicit spending limit."
+    }
+  ]
+}
