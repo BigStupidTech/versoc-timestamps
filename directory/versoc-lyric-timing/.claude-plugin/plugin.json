@@ -1,0 +1,13 @@
+{
+  "name": "versoc-lyric-timing",
+  "displayName": "Versoc Lyric Timing",
+  "version": "1.0.0",
+  "description": "Prepare lyrics for alignment, find overlaps and gaps in pasted timestamps, and estimate Versoc batch costs from track durations.",
+  "author": { "name": "Versoc", "url": "https://versoc.com" },
+  "homepage": "https://versoc.com/developers",
+  "repository": "https://github.com/BigStupidTech/versoc-timestamps/tree/lyric-timing-v1.0.0/directory/versoc-lyric-timing",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["lyrics", "word timestamps", "LRC", "SRT", "WebVTT", "forced alignment"],
+  "skills": "./skills/"
+}
