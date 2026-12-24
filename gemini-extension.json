@@ -1,0 +1,5 @@
+{
+  "name": "versoc-timestamps",
+  "version": "0.1.1",
+  "description": "Align your audio with supplied lyrics and export word timestamps, LRC, SRT, VTT or JSON with an explicit prepaid spending cap."
+}

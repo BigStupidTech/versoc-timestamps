@@ -18,6 +18,8 @@ Use the bundled `scripts/align.mjs` relative to this skill. It works with existi
 
 ## Run one job
 
+In Gemini CLI, prepare the command for the user to run in a separate private terminal with their key already configured. Never ask for the key, add it to the command or change redaction settings.
+
 Choose a new private journal path and a new output path outside shared folders and version control. Use absolute paths, a trusted Node runtime and a safe argument vector. Never interpolate filenames as shell code. The following is a template with placeholders.
 
 ```text

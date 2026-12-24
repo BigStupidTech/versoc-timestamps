@@ -2,6 +2,10 @@
 
 Turn one local recording and its matching text into timed lyrics, subtitles or JSON word timings. You supply the words in the order heard. This integration uses **prepaid Versoc credit**. The [standard API](https://versoc.com/developers) is available separately for included Free or Pro minutes.
 
+For example, a four-minute song costs **$0.24** at the [published rate](https://versoc.com/developers/commercial-preview.html) of $0.06 per minute, billed by the second with a $0.06 minimum per job. Check the quote for your actual price. Credit is added manually in $10 increments.
+
+For a folder of songs, use the [Python batch guide](https://versoc.com/developers/examples/commercial/batch.md) to check file pairs offline and limit the total spend.
+
 ## Try it
 
 1. Use Node.js 20 or later. Configure a prepaid `VERSOC_API_KEY` through your private environment. Keep it out of prompts, command arguments and project files. [Manage prepaid credit](https://versoc.com/developers/billing).
@@ -21,6 +25,15 @@ Review the [source](https://github.com/BigStupidTech/versoc-timestamps) first. I
 ```
 
 To try a local copy instead, start Claude Code with `claude --plugin-dir .` from the repository root. Automatic invocation is disabled in Claude Code.
+
+## Gemini CLI
+
+```text
+gemini extensions install https://github.com/BigStupidTech/versoc-timestamps
+gemini skills list
+```
+
+Look for `versoc-timestamps`. Ask Gemini to prepare the quote command. Run it in a private terminal where you have already configured your key. The extension does not need your key to install.
 
 ## Other Agent Skills clients
 
