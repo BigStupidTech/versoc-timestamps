@@ -1,14 +1,14 @@
 {
   "name": "versoc-audio",
   "displayName": "Versoc Audio Alignment",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Align a recording with supplied lyrics using prepaid Versoc credit. Check the price before processing and save LRC, SRT, VTT or word-level JSON locally.",
   "author": {
     "name": "Versoc",
     "url": "https://versoc.com"
   },
   "homepage": "https://versoc.com/developers/commercial-preview.html",
-  "repository": "https://github.com/BigStupidTech/versoc-timestamps/tree/audio-v1.0.0/directory/versoc-audio",
+  "repository": "https://github.com/BigStupidTech/versoc-timestamps/tree/audio-v1.0.1/directory/versoc-audio",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
@@ -19,7 +19,6 @@
     "LRC",
     "captions"
   ],
-  "network": { "hosts": ["lyric-timestamps-crnvkcp4ya-uc.a.run.app"] },
   "userConfig": {
     "prepaid_key": {
       "type": "string",

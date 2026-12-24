@@ -6,8 +6,8 @@
         "${CLAUDE_PLUGIN_ROOT}/server.mjs"
       ],
       "env": {
-        "VERSOC_PLUGIN_KEY": "${user_config.prepaid_key}",
-        "VERSOC_PLUGIN_FOLDER": "${user_config.working_folder}"
+        "CLAUDE_PLUGIN_OPTION_PREPAID_KEY": "${user_config.prepaid_key}",
+        "CLAUDE_PLUGIN_OPTION_WORKING_FOLDER": "${user_config.working_folder}"
       }
     }
   }

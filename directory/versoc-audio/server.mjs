@@ -81,7 +81,7 @@ function form(properties) {
   return {type:"object",properties,required:Object.keys(properties)};
 }
 async function doTool(name,args,{ask,signal}) {
-  const key=process.env.VERSOC_PLUGIN_KEY,setting=process.env.VERSOC_PLUGIN_FOLDER;
+  const key=process.env.CLAUDE_PLUGIN_OPTION_PREPAID_KEY,setting=process.env.CLAUDE_PLUGIN_OPTION_WORKING_FOLDER;
   const folder=typeof setting==="string" && isAbsolute(setting) && !setting.split(/[\\/]/).includes("..")?resolve(setting):"";
   ensure(typeof key==="string" && /^vsk_[\x21-\x7e]{1,508}$/.test(key) && !key.includes("\u0024{"),
     "Set a dedicated prepaid key in the plugin's sensitive configuration field. Never send it in chat.");
@@ -246,7 +246,7 @@ async function send(url, method, body, headers, signal) {
 // The caller supplies trusted tool definitions and sanitizes successful tool results.
 export function serveMcp({
   tools, callTool, input = process.stdin, output = process.stdout,
-  serverInfo = { name: "versoc-lyric-timing", version: "1.0.0" },
+  serverInfo = { name: "versoc-audio", version: "1.0.1" },
   askTimeoutMs = 120000, callTimeoutMs = 600000,
 }) {
   const object = v => v !== null && typeof v === "object" && !Array.isArray(v);
@@ -457,4 +457,4 @@ export function serveMcp({
 }
 
 if (process.argv[1] && pathToFileURL(process.argv[1]).href===import.meta.url)
-  serveMcp({tools,callTool,serverInfo:{name:"versoc-audio",version:"1.0.0"}});
+  serveMcp({tools,callTool,serverInfo:{name:"versoc-audio",version:"1.0.1"}});
