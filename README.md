@@ -53,3 +53,5 @@ Keep the private journal. A quote alone completes successfully without submittin
 Read the [skill instructions](skills/versoc-timestamps/SKILL.md) before running the script directly. Review the resulting timings, especially repeated sections and backing vocals.
 
 [Prepaid API guide](https://versoc.com/developers/commercial-preview.html) · [Pricing and billing](https://versoc.com/developers/billing) · [Public Node.js example](https://versoc.com/developers/examples/commercial/align.mjs)
+
+The [MIT license](LICENSE) covers only this connector. It excludes the Versoc API service, music and lyrics.
